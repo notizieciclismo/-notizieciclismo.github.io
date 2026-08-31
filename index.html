@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Riccardo Pagani | La mia storia nel ciclismo</title>
+<meta name="description"
+content="La storia ciclistica di Riccardo Pagani: dal Pedale Castellano al grave incidente del 2023 e al ritorno alle competizioni da Juniores con il Pedale Casalese Armofer.">
+<meta name="keywords"
+content="Riccardo Pagani, Riccardo Pagani ciclismo, Riccardo Pagani ciclista, Pedale Castellano, Pedale Casalese Armofer, ciclismo Piacenza">
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f2f2f2;
+    color: #171717;
+    line-height: 1.7;
+}
+/* COPERTINA */
+.hero {
+    min-height: 600px;
+    background:
+        linear-gradient(135deg, #080808, #252525, #080808);
+    display: flex;
+    align-items: center;
+    color: white;
+    padding: 70px 25px;
+    text-align: center;
+}
+.hero-content {
+    width: 100%;
+    max-width: 1000px;
+    margin: auto;
+}
+.label {
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    font-size: 13px;
+    font-weight: bold;
+    color: #aaa;
+    margin-bottom: 20px;
+}
+.hero h1 {
+    font-size: clamp(50px, 10vw, 100px);
+    line-height: .95;
+    margin-bottom: 30px;
+}
+.hero p {
+    max-width: 760px;
+    margin: auto;
+    font-size: 23px;
+    color: #d5d5d5;
+}
+/* MENU */
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: rgba(10,10,10,.97);
+    padding: 15px;
+    text-align: center;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-size: 13px;
+    font-weight: bold;
+}
+nav a:hover {
+    color: #aaa;
+}
+/* CONTENUTO */
+main {
+    max-width: 1000px;
+    margin: -45px auto 70px;
+    padding: 0 20px;
+    position: relative;
+}
+section {
+    background: white;
+    padding: 45px;
+    margin-bottom: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 40px rgba(0,0,0,.08);
+}
+h2 {
+    font-size: 34px;
+    margin-bottom: 25px;
+}
+h3 {
+    font-size: 22px;
+    margin: 30px 0 12px;
+}
+p {
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+.intro {
+    font-size: 22px;
+    font-weight: 500;
+}
+/* DATI */
+.profile-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 15px;
+    margin-top: 30px;
+}
+.profile-card {
+    background: #f1f1f1;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+}
+.profile-card strong {
+    display: block;
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+/* TIMELINE */
+.timeline {
+    border-left: 4px solid #111;
+    padding-left: 25px;
+    margin-top: 30px;
+}
+.timeline-item {
+    margin-bottom: 35px;
+}
+.timeline-year {
+    font-size: 27px;
+    font-weight: bold;
+    margin-bottom: 7px;
+}
+/* STATISTICHE */
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 15px;
+    margin: 30px 0;
+}
+.stat {
+    background: #111;
+    color: white;
+    padding: 25px 10px;
+    border-radius: 12px;
+    text-align: center;
+}
+.stat-number {
+    display: block;
+    font-size: 34px;
+    font-weight: bold;
+}
+/* TABELLA */
+.table-container {
+    overflow-x: auto;
+    margin-top: 25px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 700px;
+}
+th {
+    background: #111;
+    color: white;
+    padding: 14px;
+    text-align: left;
+}
+td {
+    padding: 13px;
+    border-bottom: 1px solid #ddd;
+}
+tr:hover {
+    background: #f5f5f5;
+}
+.position {
+    font-weight: bold;
+}
+/* CITAZIONE */
+.quote {
+    background: #111;
+    color: white;
+    padding: 35px;
+    border-radius: 12px;
+    font-size: 25px;
+    font-weight: bold;
+    margin: 30px 0;
+}
+/* FONTI */
+.sources {
+    color: #666;
+    font-size: 14px;
+    border-top: 1px solid #ddd;
+    padding-top: 25px;
+}
+.sources p {
+    font-size: 14px;
+}
+/* FOOTER */
+footer {
+    background: #111;
+    color: #aaa;
+    text-align: center;
+    padding: 45px 20px;
+}
+/* MOBILE */
+@media(max-width:700px) {
+    section {
+        padding: 28px 20px;
+    }
+    .profile-grid,
+    .stats {
+        grid-template-columns: 1fr;
+    }
+    .hero {
+        min-height: 500px;
+    }
+    .hero h1 {
+        font-size: 55px;
+    }
+    .hero p {
+        font-size: 18px;
+    }
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+}
+</style>
+</head>
+<body>
+<!-- COPERTINA -->
+<header class="hero">
+<div class="hero-content">
+<div class="label">
+Ciclismo · Piacenza · Biografia sportiva
+</div>
+<h1>Riccardo<br>Pagani</h1>
+<p>
+La mia storia nel ciclismo:
+dagli inizi con il Pedale Castellano,
+ai risultati nelle categorie giovanili,
+fino all'incidente e alla ripartenza.
+</p>
+</div>
+</header>
+<!-- MENU -->
+<nav>
+<a href="#profilo">PROFILO</a>
+<a href="#2022">2022</a>
+<a href="#2023">2023</a>
+<a href="#incidente">INCIDENTE</a>
+<a href="#ritorno">RITORNO</a>
+<a href="#fonti">FONTI</a>
+</nav>
+<main>
+<!-- PROFILO -->
+<section id="profilo">
+<h2>Chi sono</h2>
+<p class="intro">
+Sono Riccardo Pagani, un giovane ciclista piacentino classe 2008.
+Il ciclismo ha accompagnato una parte importante della mia
+adolescenza, tra allenamenti, gare, trasferte e competizioni.
+</p>
+<p>
+Il mio percorso agonistico è iniziato con il
+<strong>Pedale Castellano</strong>, società con la quale ho corso
+nelle categorie giovanili.
+</p>
+<div class="profile-grid">
+<div class="profile-card">
+<strong>2008</strong>
+Anno di nascita
+</div>
+<div class="profile-card">
+<strong>10034529859</strong>
+Codice UCI
+</div>
+<div class="profile-card">
+<strong>Pedale Castellano</strong>
+Prima squadra
+</div>
+</div>
+</section>
+<!-- 2022 -->
+<section id="2022">
+<h2>2022 — Esordiente</h2>
+<p>
+Il 2022 è stata una delle stagioni più importanti della mia
+prima parte di carriera.
+</p>
+<p>
+Con il Pedale Castellano ho partecipato a numerose gare,
+ottenendo diversi piazzamenti nelle prime posizioni.
+</p>
+<div class="stats">
+<div class="stat">
+<span class="stat-number">3</span>
+Podi
+</div>
+<div class="stat">
+<span class="stat-number">13</span>
+Top 10*
+</div>
+<div class="stat">
+<span class="stat-number">10°</span>
+Castelfranco Emilia
+</div>
+<div class="stat">
+<span class="stat-number">2°</span>
+Anno Esordienti
+</div>
+</div>
+<p style="font-size:13px;color:#777;">
+*Numero riferito ai risultati finora ricostruiti.
+</p>
+<h3>Le gare del 2022</h3>
+<div class="table-container">
+<table>
+<thead>
+<tr>
+<th>Data</th>
+<th>Gara</th>
+<th>Categoria</th>
+<th>Piazzamento</th>
+<th>Km</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>14/04/2022</td>
+<td>2° Trofeo Comune di Soliera</td>
+<td>Esordienti</td>
+<td class="position">7°</td>
+<td>—</td>
+</tr>
+<tr>
+<td>25/04/2022</td>
+<td>47° Trofeo Dante Sivelli A.M.</td>
+<td>Esordienti</td>
+<td class="position">8°</td>
+<td>—</td>
+</tr>
+<tr>
+<td>22/05/2022</td>
+<td>GP Città di Alba – Memorial Giuseppe “Beppe” Salvai</td>
+<td>Esordienti</td>
+<td class="position">7°</td>
+<td>26,6 km</td>
+</tr>
+<tr>
+<td>02/06/2022</td>
+<td>1° Trofeo Anna &amp; Bepi Benaglia A.M.</td>
+<td>Esordienti</td>
+<td class="position">8°</td>
+<td>36,4 km</td>
+</tr>
+<tr>
+<td>09/06/2022</td>
+<td>70° Trofeo Squillario</td>
+<td>Esordienti</td>
+<td class="position">4°</td>
+<td>—</td>
+</tr>
+<tr>
+<td>16/06/2022</td>
+<td>4° Trofeo Meneghello / Comune di Crodo</td>
+<td>Esordienti</td>
+<td class="position">3°</td>
+<td>—</td>
+</tr>
+<tr>
+<td>30/06/2022</td>
+<td>11° Memorial Besozzi</td>
+<td>Esordienti</td>
+<td class="position">3°</td>
+<td>—</td>
+</tr>
+<tr>
+<td>11/08/2022</td>
+<td>Trofeo Bosetti Luigi</td>
+<td>Esordienti</td>
+<td class="position">10°</td>
+<td>—</td>
+</tr>
+<tr>
+<td>25/08/2022</td>
+<td>3° Memorial Nonna Antonia</td>
+<td>Esordienti</td>
+<td class="position">4°</td>
+<td>—</td>
+</tr>
+<tr>
+<td>01/09/2022</td>
+<td>2° Gran Premio PMI</td>
+<td>Esordienti</td>
+<td class="position">3°</td>
+<td>—</td>
+</tr>
+<tr>
+<td>04/09/2022</td>
+<td>GP Città di Castelfranco Emilia</td>
+<td>Esordienti 2° anno</td>
+<td class="position">10°</td>
+<td>34,2 km</td>
+</tr>
+<tr>
+<td>08/09/2022</td>
+<td>24° Memorial Alberti Angelo</td>
+<td>Esordienti</td>
+<td class="position">5°</td>
+<td>—</td>
+</tr>
+<tr>
+<td>22/09/2022</td>
+<td>60° GP San Michele</td>
+<td>Esordienti</td>
+<td class="position">8°</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<!-- CASTELFRANCO -->
+<section>
+<h2>Castelfranco Emilia</h2>
+<p>
+Tra i risultati della stagione 2022 c'è il
+<strong>10° posto al GP Città di Castelfranco Emilia</strong>.
+</p>
+<p>
+La gara era lunga <strong>34,2 km</strong> e Riccardo Pagani,
+con il Pedale Castellano, ha concluso la competizione
+al decimo posto nella categoria Esordienti 2° anno.
+</p>
+<div class="quote">
+10° posto · Castelfranco Emilia · 34,2 km
+</div>
+</section>
+<!-- 2023 -->
+<section id="2023">
+<h2>2023 — Allievo</h2>
+<p>
+Nel 2023 è arrivato il passaggio alla categoria Allievi.
+Il livello delle competizioni è aumentato e con esso anche
+le difficoltà e le responsabilità.
+</p>
+<p>
+Ho continuato il mio percorso con il
+<strong>Pedale Castellano</strong>.
+</p>
+<p>
+Quella stagione, però, sarebbe diventata un momento decisivo
+della mia esperienza nel ciclismo.
+</p>
+</section>
+<!-- INCIDENTE -->
+<section id="incidente">
+<h2>L'incidente</h2>
+<p>
+Nel 2023, durante quella che secondo il mio racconto è stata
+l'ultima gara che ho disputato quell'anno, sono rimasto coinvolto
+in un <strong>grave incidente</strong>.
+</p>
+<p>
+L'incidente ha cambiato il mio percorso sportivo e mi ha portato
+a interrompere l'attività agonistica.
+</p>
+<p>
+Dopo anni trascorsi in bicicletta, tra allenamenti, gare e
+trasferte, ho dovuto fermarmi.
+</p>
+<div class="quote">
+La gara è finita. La storia no.
+</div>
+<p>
+La dinamica precisa dell'incidente e il nome della gara non sono
+riportati in questa pagina come fatti verificati, in attesa di
+ricostruire la cronaca originale.
+</p>
+</section>
+<!-- STOP -->
+<section>
+<h2>Lo stop</h2>
+<p>
+Smettere di correre non è stato semplicemente smettere di
+partecipare alle gare.
+</p>
+<p>
+Il ciclismo aveva rappresentato una parte importante della mia
+vita: allenamenti, compagni di squadra, trasferte, preparazione
+e soprattutto la sensazione di essere al via di una gara.
+</p>
+<p>
+Dopo l'incidente è arrivato un periodo lontano dalle competizioni.
+</p>
+</section>
+<!-- RITORNO -->
+<section id="ritorno">
+<h2>Il ritorno</h2>
+<p>
+La storia, però, non si è conclusa con lo stop.
+</p>
+<p>
+Successivamente sono tornato alle competizioni nella categoria
+<strong>Juniores</strong>.
+</p>
+<p>
+Nel 2025 sono entrato nella formazione Juniores del
+<strong>Pedale Casalese Armofer</strong>, tornando così a far
+parte di una squadra e a confrontarmi nuovamente con il gruppo.
+</p>
+<div class="timeline">
+<div class="timeline-item">
+<div class="timeline-year">
+2022
+</div>
+Esordiente — Pedale Castellano.<br>
+Diversi piazzamenti nelle prime posizioni.
+</div>
+<div class="timeline-item">
+<div class="timeline-year">
+2023
+</div>
+Allievo — Pedale Castellano.<br>
+Grave incidente e successivo stop agonistico.
+</div>
+<div class="timeline-item">
+<div class="timeline-year">
+2025
+</div>
+Juniores — Pedale Casalese Armofer.<br>
+Ritorno alle competizioni.
+</div>
+</div>
+</section>
+<!-- CONCLUSIONE -->
+<section>
+<h2>Una storia di ripartenza</h2>
+<p>
+Se si guardano soltanto le classifiche, la mia storia può sembrare
+una semplice successione di gare e piazzamenti.
+</p>
+<p>
+Ma dietro ogni risultato ci sono allenamenti, sacrifici,
+trasferte, cadute, momenti difficili e la voglia di migliorare.
+</p>
+<p>
+Il 2023 ha rappresentato una brusca interruzione del mio percorso.
+Il ritorno da Juniores ha rappresentato invece una nuova partenza.
+</p>
+<div class="quote">
+La caduta può fermare una corsa.
+Non necessariamente una storia.
+</div>
+</section>
+<!-- FONTI -->
+<section id="fonti">
+<h2>Fonti e verifiche</h2>
+<div class="sources">
+<p>
+<strong>Federazione Ciclistica Italiana / elenchi federali:</strong>
+dati di tesseramento e identificazione del corridore.
+</p>
+<p>
+<strong>BICITV:</strong>
+risultati e classifiche delle gare giovanili, compreso il
+GP Città di Castelfranco Emilia.
+</p>
+<p>
+<strong>Libertà:</strong>
+articoli relativi al ciclismo piacentino e al percorso sportivo
+del corridore.
+</p>
+<p>
+<strong>Tuttobici:</strong>
+presentazione della formazione Juniores del Pedale Casalese
+Armofer 2025.
+</p>
+<p>
+I dettagli della dinamica dell'incidente del 2023 saranno
+aggiunti solamente dopo aver individuato una fonte pubblica
+che li documenti.
+</p>
+</div>
+</section>
+</main>
+<footer>
+<p><strong>Riccardo Pagani</strong></p>
+<p>Profilo sportivo · Ciclismo su strada</p>
+<p style="margin-top:15px;">
+© 2026 Riccardo Pagani
+</p>
+</footer>
+</body>
+</html>
